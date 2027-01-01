@@ -120,12 +120,12 @@
                                 <span class="value">28%</span>
                             </div>
                             <div class="entry">
-                                <span class="name">Json</span>
+                                <span class="name">Text</span>
                                 <div class="bar" style="width: 11.416%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">14%</span>
                             </div>
                             <div class="entry">
-                                <span class="name">Text</span>
+                                <span class="name">Json</span>
                                 <div class="bar" style="width: 11.416%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 <span class="value">14%</span>
                             </div>
